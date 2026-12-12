@@ -21,6 +21,12 @@
             "state": "translated",
             "value": "Bluetooth нужен, чтобы найти устройство Xiaomi и установить циферблат."
           }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le Bluetooth est nécessaire pour trouver votre appareil Xiaomi et installer des cadrans."
+          }
         }
       }
     },
@@ -43,6 +49,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Чтобы сохранить снимок циферблата в Фото."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour enregistrer une capture du cadran dans Photos."
           }
         }
       }
