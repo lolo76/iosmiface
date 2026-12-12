@@ -106,6 +106,7 @@ enum StoreText {
         switch lang {
         case "uk": return plural(n, "стиль", "стилі", "стилів")
         case "ru": return plural(n, "стиль", "стиля", "стилей")
+        case "fr": return n <= 1 ? "\(n) style" : "\(n) styles"
         default: return n == 1 ? "1 style" : "\(n) styles"
         }
     }
@@ -114,6 +115,7 @@ enum StoreText {
         switch lang {
         case "uk": return plural(n, "колір", "кольори", "кольорів")
         case "ru": return plural(n, "цвет", "цвета", "цветов")
+        case "fr": return n <= 1 ? "\(n) couleur" : "\(n) couleurs"
         default: return n == 1 ? "1 color" : "\(n) colors"
         }
     }
@@ -132,6 +134,7 @@ enum StoreText {
         switch lang {
         case "uk": return pluralWord(m, "завантаження", "завантаження", "завантажень")
         case "ru": return pluralWord(m, "загрузка", "загрузки", "загрузок")
+        case "fr": return n <= 1 ? "téléchargement" : "téléchargements"
         default: return n == 1 ? "download" : "downloads"
         }
     }
@@ -140,6 +143,7 @@ enum StoreText {
         switch lang {
         case "uk": return pluralWord(m, "перегляд", "перегляди", "переглядів")
         case "ru": return pluralWord(m, "просмотр", "просмотра", "просмотров")
+        case "fr": return n <= 1 ? "vue" : "vues"
         default: return n == 1 ? "view" : "views"
         }
     }
@@ -168,6 +172,7 @@ enum StoreText {
         switch lang {
         case "uk": return grouped(n) + " " + pluralWord(n, "завантаження", "завантаження", "завантажень")
         case "ru": return grouped(n) + " " + pluralWord(n, "загрузка", "загрузки", "загрузок")
+        case "fr": return grouped(n) + (n <= 1 ? " téléchargement" : " téléchargements")
         default: return grouped(n) + (n == 1 ? " download" : " downloads")
         }
     }
@@ -177,6 +182,7 @@ enum StoreText {
         switch lang {
         case "uk": return grouped(n) + " " + pluralWord(n, "перегляд", "перегляди", "переглядів")
         case "ru": return grouped(n) + " " + pluralWord(n, "просмотр", "просмотра", "просмотров")
+        case "fr": return grouped(n) + (n <= 1 ? " vue" : " vues")
         default: return grouped(n) + (n == 1 ? " view" : " views")
         }
     }

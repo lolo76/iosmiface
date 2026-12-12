@@ -278,6 +278,7 @@ struct ProjectsView: View {
         switch Bundle.main.preferredLocalizations.first ?? "en" {
         case "uk": return "\(n) " + (one ? "стиль" : few ? "стилі" : "стилів")
         case "ru": return "\(n) " + (one ? "стиль" : few ? "стиля" : "стилей")
+        case "fr": return n <= 1 ? "\(n) style" : "\(n) styles"
         default: return n == 1 ? "1 style" : "\(n) styles"
         }
     }
